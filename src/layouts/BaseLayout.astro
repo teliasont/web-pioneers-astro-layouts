@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 // import Footer Component
+import { Footer } from '../components/Footer.astro';
 
 import { SITE_TITLE } from '../consts';
 
@@ -25,11 +26,7 @@ const pageTitle = title === SITE_TITLE ? title : `${title} | ${SITE_TITLE}`;
 			<slot />
 		</main>
 
-		<footer class="text-center">
-
-			<p>&copy; YEAR Name of Website</p>
-
-		</footer>
+		<Footer />
 
 	</body>
 </html>
